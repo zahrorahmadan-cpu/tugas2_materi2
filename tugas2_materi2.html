@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+     <link rel="stylesheet" href="bootstrap/css/bootstrap.min.css">
+   <style>
+        .hero{
+            background-image: url("asset/anak\ sma.jpeg");
+            background-size: cover;
+            background-position: center;
+            min-height: 0;
+            
+        }
+        .overlay{
+            background-color: rgba(0, 0, 0, 0.5);
+            min-height: 70vh;
+        }
+   </style>
+</head>
+<body>
+    <div class="hero">
+        <div class="overlay d-flex justify-content-center align-items-center text-center">
+            <div class="text-white">
+                <h1 class="display-5 fw-bold">Sistem Manajemen Siswa</h1>
+                <p class="fs-4">Kelola data kehadiran, profi, dan status akademik siswa menjadi lebih mudah</p>
+                <button class="btn btn-primary btn-lg">Lihat Tabel</button>
+                <button class="btn btn-outline-light btn-lg">Lihat Paduan</button>
+            </div>
+        </div>
+    </div>
+    <div class="container mt-4">
+    <nav aria-label="breadcrumb">
+            <ol class="breadcrumb">
+                <li class="breadcrumb-item">
+                    <a href="#">Home</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Dashboard</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Visi Misi</a>
+                </li>
+                <li class="breadcrumb-item">
+                    <a href="#">Jurusan</a>
+                </li>
+                <li class="breadcrumb-item active" aria-current="page">Data Siswa 2026
+                </li>
+            </ol>
+        </nav>
+        </div>
+        <div class="container mt-5">
+  <h3 class="text-center mb-4 text-center mb-4 fw-bold">Visi & Misi Lembaga</h3>
+  <div class="row">
+
+    <!-- VISI -->
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-header bg-primary text-white text-center">VISI SEKOLAH</div>
+        <div class="card-body d-flex align-items-center">
+          <p class="card-text text-center" style="font-size: 30px;">
+            "Menciptakan Insan Bertaqwa yang Solutif, Santun, Optimis,
+            Lugas, Terampil dan Inovatif, Guna Menjunjung Martabat Bangsa."
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- MISI -->
+    <div class="col-md-6 mb-3">
+      <div class="card h-100 shadow-sm">
+        <div class="card-header bg-dark text-white text-center">MISI SEKOLAH</div>
+
+          <ul class="list-group">
+            <li class="list-group-item d-flex align-items-start small">
+                <span class="badge bg-primary rounded-pill me-2">01</span>
+                Excelent: Meningkatkan pelayanan pada siswa dengan mengedepankan pembelajaran yang beripihak pada siswa.
+            </li>
+            <li class="list-group-item d-flex align-items-start small">
+                <span class="badge bg-primary rounded-pill me-2">02</span>
+                Smart: Mengembangkan keunggulan dengan mengedepanakan sikapa mandiri kreatif dan kolaboratif sesuai dengan profil pelajar pancasila.
+            </li>
+            <li class="list-group-item d-flex align-items-start small">
+                <span class="badge bg-primary rounded-pill me-2">03</span>
+                Attainable; Mewujudkan sekolah sekolah sebagai wadah kreasi, inovasi untuk pengembangan ilmu pengetahuan dan teknologi
+            </li>
+            <li class="list-group-item d-flex align-items-start small">
+                <span class="badge bg-primary rounded-pill me-2">04</span>
+               Timebound; Menciptakan sekolah yang menerapkan perencanaan berbasis data dan melibatkan seluruh warga sekolah
+            </li>
+            <li class="list-group-item d-flex align-items-start small">
+                <span class="badge bg-primary rounded-pill me-2">05</span>
+               Actual; Mendidik dan melatih peserta didik sesuai kebutuhan dunia kerja
+            </li>
+         </ul>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!--jurusan -->
+ <div class="container py-5">
+    <h2 class="text-center mb-4 fw-bold " id="jurusan"> Ringkasan Angkatan Per Jurusan</h2>
+    <div class="row g-4 justify-content-center mb-4">
+        <div class="card-group">
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm position-relative">
+                <img src="asset/software-engineer.jpeg" alt="rpl" style="height: 200px; object-fit: cover">
+                <div class="card-body">
+                    <div>
+                        <span class="position-absolute top-0 start-50  translate-middle badge rounded-pill bg-danger ">Terpopuler</span>
+                    </div>
+                    <h5 class=" card- tittle fw-bold text-primary">PPLG</h5>
+                    <p class="card-text text-muted small">Pegembangan perangkat lunak dan Gim, berfokus pada coding, web Apps.</p>
+                    <p class="card-text mb-0"><strong> Siswa:</strong>120</p>
+                    <p class="card-text "><strong> Lab:</strong>4 Ruangan</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4 ">
+            <div class="card h-100 shadow-sm ">
+                <img src="asset/tkj.jpg" alt="rpl" style="height: 200px; object-fit: cover">
+                <div class="card-body">
+                    <h5 class=" card- tittle fw-bold text-primary">TJKT</h5>
+                    <p class="card-text text-muted small">Teknik Komputer Jaringan & Telekomunikasi. Ahli dalam infrastruktur server dan jaringan.</p>
+                    <p class="card-text mb-0"><strong> Siswa:</strong>115</p>
+                    <p class="card-text "><strong> Lab:</strong>3 Ruangan</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm ">
+                <img src="asset/cooking.webp" alt="rpl" style="height: 200px; object-fit: cover">
+                <div class="card-body">
+                    <h5 class=" card-tittle fw-bold text-primary">Kuliner</h5>
+                    <p class="card-text text-muted small">Seni Kuliner & Tata Boga menciptakan tenaga profesional pda hospitality dan restoran.</p>
+                    <p class="card-text mb-0"><strong> Siswa:</strong>120</p>
+                    <p class="card-text "><strong> Dapur:</strong>3 Standar Industri</p>
+                    
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="col-md-4">
+            <div class=" card h-100 shadow-sm ">
+                <img src="asset/busana.avif" alt="rpl" style="height: 200px; object-fit: cover">
+                <div class="card-body">
+                    <h5 class=" card- tittle fw-bold text-primary">Busana</h5>
+                    <p class="card-text text-muted small">Desain dan produksi Busana. Fokus padsa kreativitas fashion dan teknik menjahit modern.</p>
+                    <p class="card-text mb-0"><strong> Siswa:</strong>90</p>
+                    <p class="card-text "><strong> Studio:</strong>2 Workshop</p>
+                    
+                </div>
+            </div>
+        </div>
+        <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+                <img src="asset/otomotif.jpeg" alt="rpl" style="height: 200px; object-fit: cover">
+                <div class="card-body">
+                    <h5 class=" card- tittle fw-bold text-primary">Otomotif</h5>
+                    <p class="card-text text-muted small">Teknik Kendaraan Ringan. Mempelajari mesin, kelistrikan mobil, dan manajemen bengkel.</p>
+                    <p class="card-text mb-0"><strong> Siswa:</strong>120</p>
+                    <p class="card-text "><strong> Lab:</strong>4 Ruangan</p>
+                    
+                </div>
+            </div>
+        </div>
+    </div>
+ </div>
+ <div class="container mt-5 text-center">
+    <h3 class="text-center fw-bold ">Tabel Data Siswa</h3>
+    <p class="">Kelola sirus administrasi siswa secara real time.</p>
+        <div class="alert alert-info alert-dismissible fade show text-center" role="alert">
+            <strong>Info!</strong> Klik tombol <strong>Edit</strong> untuk mengubah data profil siswa
+        </div>
+ </div>
+ <div class="container align-middle text-center">
+    <table class="table table-bordered table-secondary table-hover table-striped">
+        <thead class="table-primary">
+            <tr>
+                <th>No</th>
+                <th>Foto</th>
+                <th>Nama</th>
+                <th>Kelas</th>
+                <th>Status</th>
+                <th>Aksi</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr class="text-center align-middle">
+                <td> 1</td>
+                <td> Martin</td>
+                <td> X PPLG 2</td>
+                <td> <img src="asset/martin.jpeg" alt="gambar" style="max-width: 60px;" class="rounded-circle"></td>
+                <td> <span class="badge bg-info">Aktif</span></td>
+                <td><button class="btn btn-warning position-justify">Edit</button> 
+                    <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            <tr class="text-center align-middle">
+                <td> 2</td>
+                <td> James</td>
+                <td> X PPLG 2</td>
+                <td> <img src="asset/james.jpeg" alt="gambar" style="max-width: 60px;" class="rounded-circle"></td>
+                <td> <span class="badge bg-info">Aktif</span></td>
+                <td><button class="btn btn-warning position-justify">Edit</button> 
+                    <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            <tr class="text-center align-middle">
+                <td> 3</td>
+                <td> Juhoon</td>
+                <td> X PPLG 2</td>
+                <td> <img src="asset/junu.jpeg" alt="gambar" style="max-width: 60px;" class="rounded-circle"></td>
+                <td> <span class="badge bg-warning">Sakit</span></td>
+                <td><button class="btn btn-warning position-justify">Edit</button> 
+                    <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            <tr class="text-center align-middle">
+                <td> 4</td>
+                <td> Sean</td>
+                <td> X PPLG 2</td>
+                <td> <img src="asset/sean.jpeg" alt="gambar" style="max-width: 60px;" class="rounded-circle"></td>
+                <td> <span class="badge bg-success">Izin</span></td>
+                <td><button class="btn btn-warning position-justify">Edit</button> 
+                    <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+            <tr class="text-center align-middle">
+                <td> 5</td>
+                <td> Kean</td>
+                <td> X PPLG 2</td>
+                <td> <img src="asset/kono.jpeg" alt="gambar" style="max-width: 60px;" class="rounded-circle"></td>
+                <td> <span class="badge bg-danger">Alpha</span></td>
+                <td><button class="btn btn-warning">Edit</button> 
+                    <button class="btn btn-danger">Hapus</button></td>
+            </tr>
+        </tbody>
+    </table>
+ </div>
+<div class=" d-flex justify-content-center">
+    <nav aria-label="pagination">
+        <ul class="pagination">
+            <li class="page-item dissabled"><a href="#" class="page-link">Previous</a></li>
+            <li class="page-item active"><a href="#" class="page-link">1</a></li>
+            <li class="page-item"><a href="#" class="page-link">2</a></li>
+            <li class="page-item"><a href="#" class="page-link">3</a></li>
+            <li class="page-item"><a href="#" class="page-link">Next</a></li>
+        </ul>
+    </nav>
+</div>
+<div class="text-center">
+    <button class="btn btn-primary">Tambah Data Siswa</button>
+    <button class="btn btn-outline-success">Ekspor ke Excel</button>
+</div>
+<script src="bootstrap-5.3.8-dist/bootstrap-5.3.8-dist/js/bootstrap.min.js"></script>
+
+</body>
+</body>
+</html>
